@@ -11,6 +11,7 @@ The launcher currently includes:
 - Video playback
 - Image viewer
 - Music playback (Alpha)
+- File Manager (Beta)
 - Access to Android settings
 - Small customization options
 
